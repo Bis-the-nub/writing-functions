@@ -57,6 +57,7 @@ z_scores(3)
 ```
 
 ## Let's compute some stuff
+
 Let's compute and return the mean and sd of a numeric vector
 
 ```{r}
@@ -213,4 +214,3 @@ nsduh_import = function(html, table_num) {
 
 nsduh_import(nsduh_html, table_num = 1)
 ```
-
